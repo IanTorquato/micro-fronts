@@ -1,2 +1,3 @@
 packages:
   - 'apps/using-packages/*'
+  - 'apps/using-simple-spa/*'
