@@ -1,11 +1,16 @@
 {
   "compilerOptions": {
     "composite": true,
+    "customConditions": [
+      "@micro-fronts/source"
+    ],
     "declarationMap": true,
     "emitDeclarationOnly": true,
     "importHelpers": true,
     "isolatedModules": true,
-    "lib": ["es2022"],
+    "lib": [
+      "es2022"
+    ],
     "module": "esnext",
     "moduleResolution": "bundler",
     "noEmitOnError": true,
@@ -15,7 +20,6 @@
     "noUnusedLocals": true,
     "skipLibCheck": true,
     "strict": true,
-    "target": "es2022",
-    "customConditions": ["@micro-fronts/source"]
+    "target": "es2022"
   }
 }

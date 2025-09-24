@@ -1,16 +1,16 @@
 /// <reference types='vitest' />
-import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react-swc';
+import { defineConfig } from 'vite';
 
 export default defineConfig(() => ({
   root: __dirname,
   cacheDir: '../../../node_modules/.vite/apps/using-packages/header-react',
   server: {
-    port: 4200,
+    port: 3001,
     host: 'localhost',
   },
   preview: {
-    port: 4200,
+    port: 3001,
     host: 'localhost',
   },
   plugins: [react()],

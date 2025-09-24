@@ -1,8 +1,8 @@
 {
   "name": "@micro-fronts/header-react-simple-spa",
-  "version": "0.0.1",
-  "private": true,
   "nx": {
     "name": "header-react-simple-spa"
-  }
+  },
+  "private": true,
+  "version": "0.0.1"
 }
