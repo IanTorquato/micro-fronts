@@ -1,0 +1,8 @@
+{
+  "name": "@micro-fronts/header-react-module-federation",
+  "version": "0.0.1",
+  "private": true,
+  "nx": {
+    "name": "header-react-module-federation"
+  }
+}

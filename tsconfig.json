@@ -20,6 +20,15 @@
     },
     {
       "path": "./apps/using-simple-spa/footer-react"
+    },
+    {
+      "path": "./apps/using-module-federation/footer-react"
+    },
+    {
+      "path": "./apps/using-module-federation/header-react"
+    },
+    {
+      "path": "./apps/using-module-federation/root-react"
     }
   ]
 }
