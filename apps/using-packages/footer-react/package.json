@@ -1,8 +1,17 @@
 {
+  "exports": {
+    ".": {
+      "default": "./src/index.ts",
+      "import": "./src/index.ts",
+      "types": "./src/index.ts"
+    },
+    "./package.json": "./package.json"
+  },
+  "main": "./src/index.ts",
   "name": "@micro-fronts/footer-react-package",
   "nx": {
     "name": "footer-react-package"
   },
-  "private": true,
+  "types": "./src/index.ts",
   "version": "0.0.1"
 }

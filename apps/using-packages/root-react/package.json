@@ -1,4 +1,8 @@
 {
+  "dependencies": {
+    "@micro-fronts/footer-react-package": "workspace:*",
+    "@micro-fronts/header-react-package": "workspace:*"
+  },
   "name": "@micro-fronts/root-react-package",
   "nx": {
     "name": "root-react-package"

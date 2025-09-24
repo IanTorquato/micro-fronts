@@ -1,7 +1,7 @@
 // Uncomment this line to use CSS modules
 // import styles from './app.module.css';
 
-export function App() {
+export function Header() {
   return (
     <div>
       <h1>
@@ -12,4 +12,4 @@ export function App() {
   );
 }
 
-export default App;
+export default Header;

@@ -4,6 +4,12 @@
   "include": [],
   "references": [
     {
+      "path": "../header-react"
+    },
+    {
+      "path": "../footer-react"
+    },
+    {
       "path": "./tsconfig.app.json"
     }
   ]
