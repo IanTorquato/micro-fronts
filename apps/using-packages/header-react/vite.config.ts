@@ -1,16 +1,16 @@
 /// <reference types='vitest' />
 import { defineConfig } from 'vite';
-import react from '@vitejs/plugin-react';
+import react from '@vitejs/plugin-react-swc';
 
 export default defineConfig(() => ({
   root: __dirname,
-  cacheDir: '../../node_modules/.vite/apps/header-react',
+  cacheDir: '../../../node_modules/.vite/apps/using-packages/header-react',
   server: {
     port: 4200,
     host: 'localhost',
   },
   preview: {
-    port: 4300,
+    port: 4200,
     host: 'localhost',
   },
   plugins: [react()],
@@ -25,5 +25,8 @@ export default defineConfig(() => ({
     commonjsOptions: {
       transformMixedEsModules: true,
     },
+  },
+  define: {
+    'import.meta.vitest': undefined,
   },
 }));

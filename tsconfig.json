@@ -4,7 +4,13 @@
   "files": [],
   "references": [
     {
-      "path": "./apps/header-react"
+      "path": "./apps/using-packages/footer-react"
+    },
+    {
+      "path": "./apps/using-packages/header-react"
+    },
+    {
+      "path": "./apps/using-packages/root-react"
     }
   ]
 }
