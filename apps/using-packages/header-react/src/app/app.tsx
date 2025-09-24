@@ -1,15 +1,7 @@
-// Uncomment this line to use CSS modules
-// import styles from './app.module.css';
+import styles from './app.module.css';
 
 export function Header() {
-  return (
-    <div>
-      <h1>
-        <span> Hello there, </span>
-        Welcome header-react-package 👋
-      </h1>
-    </div>
-  );
+  return <header className={styles.header}>Header Package</header>;
 }
 
 export default Header;

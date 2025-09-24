@@ -1,1 +1,8 @@
-/* Your styles goes here. */
+.header {
+  align-items: center;
+  background-color: #f002;
+  border-bottom: 1px solid #0004;
+  display: flex;
+  height: 40px;
+  padding: 0 16px;
+}
