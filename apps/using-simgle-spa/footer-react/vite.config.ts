@@ -4,13 +4,13 @@ import { defineConfig } from 'vite';
 
 export default defineConfig(() => ({
   root: __dirname,
-  cacheDir: '../../../node_modules/.vite/apps/using-simple-spa/root-react',
+  cacheDir: '../../../node_modules/.vite/apps/using-simgle-spa/footer-react',
   server: {
-    port: 3000,
+    port: 3002,
     host: 'localhost',
   },
   preview: {
-    port: 3000,
+    port: 3002,
     host: 'localhost',
   },
   plugins: [react()],

@@ -1,8 +1,0 @@
-{
-  "name": "@micro-fronts/footer-react-simple-spa",
-  "nx": {
-    "name": "footer-react-simple-spa"
-  },
-  "private": true,
-  "version": "0.0.1"
-}

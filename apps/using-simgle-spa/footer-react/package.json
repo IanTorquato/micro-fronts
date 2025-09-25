@@ -1,0 +1,8 @@
+{
+  "name": "@micro-fronts/footer-react-simgle-spa",
+  "nx": {
+    "name": "footer-react-simgle-spa"
+  },
+  "private": true,
+  "version": "0.0.1"
+}

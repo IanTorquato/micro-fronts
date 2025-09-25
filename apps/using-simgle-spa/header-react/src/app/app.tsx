@@ -6,7 +6,7 @@ export function App() {
     <div>
       <h1>
         <span> Hello there, </span>
-        Welcome header-react-simple-spa 👋
+        Welcome header-react-simgle-spa 👋
       </h1>
     </div>
   );

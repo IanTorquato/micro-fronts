@@ -4,7 +4,7 @@ import { defineConfig } from 'vite';
 
 export default defineConfig(() => ({
   root: __dirname,
-  cacheDir: '../../../node_modules/.vite/apps/using-simple-spa/header-react',
+  cacheDir: '../../../node_modules/.vite/apps/using-simgle-spa/header-react',
   server: {
     port: 3001,
     host: 'localhost',

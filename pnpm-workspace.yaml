@@ -1,4 +1,4 @@
 packages:
   - 'apps/using-packages/*'
-  - 'apps/using-simple-spa/*'
+  - 'apps/using-simgle-spa/*'
   - 'apps/using-module-federation/*'

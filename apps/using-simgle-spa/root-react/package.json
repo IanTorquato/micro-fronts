@@ -1,0 +1,8 @@
+{
+  "name": "@micro-fronts/root-react-simgle-spa",
+  "nx": {
+    "name": "root-react-simgle-spa"
+  },
+  "private": true,
+  "version": "0.0.1"
+}

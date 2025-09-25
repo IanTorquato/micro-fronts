@@ -152,11 +152,11 @@ importers:
         specifier: workspace:*
         version: link:../header-react
 
-  apps/using-simple-spa/footer-react: {}
+  apps/using-simgle-spa/footer-react: {}
 
-  apps/using-simple-spa/header-react: {}
+  apps/using-simgle-spa/header-react: {}
 
-  apps/using-simple-spa/root-react: {}
+  apps/using-simgle-spa/root-react: {}
 
 packages:
 
