@@ -1,4 +1,7 @@
 {
+  "devDependencies": {
+    "@originjs/vite-plugin-federation": "^1.3.6"
+  },
   "name": "@micro-fronts/header-react-module-federation",
   "nx": {
     "name": "header-react-module-federation"

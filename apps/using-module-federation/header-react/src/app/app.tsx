@@ -1,15 +1,25 @@
-// Uncomment this line to use CSS modules
-// import styles from './app.module.css';
+import { memo, useEffect, useState } from 'react';
+import styles from './app.module.css';
 
-export function App() {
-  return (
-    <div>
-      <h1>
-        <span> Hello there, </span>
-        Welcome header-react-module-federation 👋
-      </h1>
-    </div>
-  );
-}
+const Header = memo(() => {
+  const [userName, setUserName] = useState<string>('-');
 
-export default App;
+  console.log('Header rendered');
+
+  useEffect(() => {
+    const handleUserNameChanged = (event: CustomEvent) => {
+      setUserName(event.detail.userName);
+    };
+
+    // Listen for user name changed events
+    window.addEventListener('userNameChanged', handleUserNameChanged as EventListener);
+
+    return () => {
+      window.removeEventListener('userNameChanged', handleUserNameChanged as EventListener);
+    };
+  }, []);
+
+  return <header className={styles.header}>Header Package - Welcome {userName}</header>;
+});
+
+export default Header;

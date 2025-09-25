@@ -14,7 +14,7 @@ export function App() {
       <main className={styles['main-content']}>
         Root Package
         <button type="button" onClick={setRandomUser}>
-          Change User
+          Change User - ID {user?.id}
         </button>
       </main>
 
