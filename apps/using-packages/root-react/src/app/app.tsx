@@ -1,16 +1,24 @@
 import { Footer } from '@micro-fronts/footer-react-package';
 import { Header } from '@micro-fronts/header-react-package';
 
+import { useUser } from '../contexts/User/hooks';
 import styles from './app.module.css';
 
 export function App() {
+  const { user, setRandomUser } = useUser();
+
   return (
     <div>
-      <Header />
+      <Header userName={user?.name || '-'} />
 
-      <main className={styles['main-content']}>Root Package</main>
+      <main className={styles['main-content']}>
+        Root Package
+        <button type="button" onClick={setRandomUser}>
+          Change User
+        </button>
+      </main>
 
-      <Footer />
+      <Footer userEmail={user?.email || '-'} />
     </div>
   );
 }

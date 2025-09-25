@@ -1,7 +1,11 @@
 import styles from './app.module.css';
 
-export function Header() {
-  return <header className={styles.header}>Header Package</header>;
+type HeaderProps = {
+  userName: string;
+};
+
+export function Header({ userName }: HeaderProps) {
+  return <header className={styles.header}>Header Package - Welcome {userName}</header>;
 }
 
 export default Header;
